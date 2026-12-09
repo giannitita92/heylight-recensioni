@@ -4451,17 +4451,29 @@
    "versione": "",
    "risposta": "",
    "visto_il": "2026-12-09T17:40:17"
+  },
+  "and-71b686e6-933e-4473-891f-fc7055b382db": {
+   "id": "and-71b686e6-933e-4473-891f-fc7055b382db",
+   "store": "Android",
+   "autore": "Marco Monticciolo",
+   "data": "2026-12-08T22:08:47",
+   "voto": 5,
+   "titolo": "",
+   "testo": "pure a me per un paio di giorni l'app non funzionava più sul mio cellulare. ora e tornato a funzionare perfettamente dopo una settimana circa.",
+   "versione": "1.0.29",
+   "risposta": "",
+   "visto_il": "2026-12-09T22:56:53"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54305,
-   "n_valutazioni": 569,
+   "voto_medio": 4.54145,
+   "n_valutazioni": 567,
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.09901,
-   "n_valutazioni": 846,
+   "voto_medio": 3.1176472,
+   "n_valutazioni": 847,
    "versione": "1.0.29"
   }
  },
@@ -4475,6 +4487,11 @@
    "ts": "2026-12-09T17:40",
    "iOS": 4.543,
    "Android": 3.099
+  },
+  {
+   "ts": "2026-12-09T22:56",
+   "iOS": 4.541,
+   "Android": 3.118
   }
  ],
  "first_run_done": true
