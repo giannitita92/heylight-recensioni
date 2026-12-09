@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recensioni app HeyLight</title>
+<style>
+.viz-root{
+  color-scheme:light;
+  --bg:#f6f6f4; --surface-1:#ffffff; --border:#e4e4e0;
+  --text-primary:#191919; --text-secondary:#666666; --grid:#ececea;
+  --series-1:#257de0; --series-2:#f47230; --bar:#7a7a76;
+  --critical:#d93a3b; --critical-bg:#fdecec; --good:#008a17;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    color-scheme:dark;
+    --bg:#111111; --surface-1:#191919; --border:#2c2c2c;
+    --text-primary:#efefef; --text-secondary:#9c9c9c; --grid:#262626;
+    --series-1:#338ced; --series-2:#e76624; --bar:#8f8f8a;
+    --critical:#eb6263; --critical-bg:#3a1d1d; --good:#0aac23;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.viz-root{background:var(--bg);color:var(--text-primary);min-height:100vh;padding:24px}
+.wrap{max-width:1200px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+h1{font-size:22px;margin:0}
+h2{font-size:15px;margin:0 0 12px}
+.muted{color:var(--text-secondary);font-size:12.5px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--surface-1)}
+.seg button{border:0;background:none;color:var(--text-primary);padding:6px 12px;cursor:pointer;font:inherit}
+.seg button.on{background:var(--text-primary);color:var(--surface-1)}
+input[type=search]{border:1px solid var(--border);border-radius:8px;padding:6px 10px;background:var(--surface-1);color:var(--text-primary);font:inherit;min-width:220px}
+.grid{display:grid;gap:12px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:12px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:16px}
+.kpi .v{font-size:28px;font-weight:650;letter-spacing:-.5px}
+.kpi .l{color:var(--text-secondary);font-size:12.5px}
+.kpi .s{font-size:12px;color:var(--text-secondary);margin-top:2px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.charts{grid-template-columns:2fr 1fr;margin-bottom:12px}
+.charts2{grid-template-columns:1fr 1fr;margin-bottom:12px}
+@media (max-width:860px){.charts,.charts2{grid-template-columns:1fr}}
+svg text{fill:var(--text-secondary);font-size:11px}
+.legend{display:flex;gap:14px;font-size:12.5px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:600;color:var(--text-secondary);border-bottom:1px solid var(--border);padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid var(--grid);padding:8px 6px;vertical-align:top}
+tr.bad td:first-child{box-shadow:inset 3px 0 0 var(--critical)}
+.stars{white-space:nowrap;font-weight:600}
+.badge{display:inline-block;font-size:11px;border:1px solid var(--border);border-radius:10px;padding:1px 7px;margin:1px 2px 1px 0;color:var(--text-secondary)}
+.badge.crit{border-color:var(--critical);color:var(--critical);background:var(--critical-bg)}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;z-index:9}
+.tablewrap{max-height:640px;overflow:auto}
+.empty{color:var(--text-secondary);padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header>
+    <div><h1>Recensioni app HeyLight</h1>
+      <div class="muted">App Store e Google Play · storico locale · aggiornato <span id="gen"></span></div></div>
+    <div class="muted" id="totale"></div>
+  </header>
+
+  <div class="filters">
+    <div class="seg" id="f-periodo">
+      <button data-v="7">7 gg</button><button data-v="30" class="on">30 gg</button>
+      <button data-v="90">90 gg</button><button data-v="365">12 mesi</button><button data-v="0">Tutto</button>
+    </div>
+    <div class="seg" id="f-store">
+      <button data-v="all" class="on">Entrambi</button><button data-v="iOS">iOS</button><button data-v="Android">Android</button>
+    </div>
+    <div class="seg" id="f-voto">
+      <button data-v="all" class="on">Tutte le stelle</button><button data-v="bad">Sotto soglia</button>
+    </div>
+    <input type="search" id="f-q" placeholder="Cerca nel testo (es. login, carta)">
+  </div>
+
+  <div class="grid kpis" id="kpis"></div>
+
+  <div class="grid charts">
+    <div class="card"><h2>Voto medio settimanale delle recensioni</h2>
+      <div class="legend" id="leg-trend"></div><div id="ch-trend"></div></div>
+    <div class="card"><h2>Distribuzione stelle</h2><div id="ch-dist"></div></div>
+  </div>
+  <div class="grid charts2">
+    <div class="card"><h2>Temi nelle recensioni sotto soglia</h2>
+      <div class="muted" style="margin:-6px 0 8px">Classificazione automatica per parole chiave</div><div id="ch-temi"></div></div>
+    <div class="card"><h2>Recensioni sotto soglia per versione app</h2><div id="ch-ver"></div></div>
+  </div>
+
+  <div class="card">
+    <h2>Recensioni <span class="muted" id="n-rows"></span></h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Data</th><th>Store</th><th>Voto</th><th>Recensione</th><th>Temi</th><th>Vers.</th><th>Risposta</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+const SOGLIA = D.soglia || 4;
+const TEMI = [
+  ["Accesso / login", /(login|accesso|accedere|entrare|pin|password|biometri|face ?id|impronta|loop|sblocc)/i],
+  ["Errori / crash", /(errore|crash|si blocca|bloccat|non funziona|non va|si chiude|anomalia|bug|impossibile)/i],
+  ["Assistenza", /(assistenza|servizio clienti|operator|call ?center|chiamat|telefon|risposta|supporto)/i],
+  ["Rate / pagamenti", /(rata|rate|pagament|addebit|iban|scadenz|rimbors|interess)/i],
+  ["Carta / wallet", /(carta|wallet|google pay|apple pay|visa|pos)/i],
+  ["Registrazione / documenti", /(registra|document|identit|selfie|spid|otp|codice|verific)/i],
+  ["Trasparenza / Compass", /(compass|trasparen|chiar|nascost|truffa|commission)/i],
+  ["Lentezza / aggiornamento", /(lent|aggiorna|caricamento|attesa|update)/i],
+];
+const temiDi = r => TEMI.filter(([,re]) => re.test((r.titolo||"")+" "+(r.testo||""))).map(([n])=>n);
+const col = s => s==="iOS" ? "var(--series-1)" : "var(--series-2)";
+const fmtD = s => s ? new Date(s).toLocaleDateString("it-IT",{day:"2-digit",month:"short",year:"2-digit"}) : "";
+const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const stelle = v => "★".repeat(v)+"☆".repeat(5-v);
+const tip = document.getElementById("tip");
+function showTip(e,html){tip.innerHTML=html;tip.style.display="block";
+  const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+"px";tip.style.top=(e.clientY+14)+"px";}
+function hideTip(){tip.style.display="none";}
+
+const st = {periodo:30, store:"all", voto:"all", q:""};
+document.querySelectorAll(".seg").forEach(seg=>seg.addEventListener("click",e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  seg.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+  const key={"f-periodo":"periodo","f-store":"store","f-voto":"voto"}[seg.id];
+  st[key]= key==="periodo" ? +b.dataset.v : b.dataset.v; render();
+}));
+document.getElementById("f-q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();render();});
+
+function filtered({ignoreVoto=false}={}){
+  const lim = st.periodo ? Date.now()-st.periodo*864e5 : 0;
+  return D.reviews.filter(r=>{
+    if(st.periodo && new Date(r.data).getTime()<lim) return false;
+    if(st.store!=="all" && r.store!==st.store) return false;
+    if(!ignoreVoto && st.voto==="bad" && r.voto>=SOGLIA) return false;
+    if(st.q && !((r.titolo||"")+" "+(r.testo||"")).toLowerCase().includes(st.q)) return false;
+    return true;
+  });
+}
+
+function kpis(all){
+  const el=document.getElementById("kpis"); let h="";
+  ["iOS","Android"].forEach(s=>{
+    const sm=D.summary[s]||{};
+    h+=`<div class="card kpi"><div class="l"><span class="dot" style="background:${col(s)}"></span>${s==="iOS"?"App Store":"Google Play"} · voto store</div>
+      <div class="v">${sm.voto_medio!=null?(+sm.voto_medio).toFixed(1).replace(".",","):"–"}</div>
+      <div class="s">${sm.n_valutazioni!=null?Number(sm.n_valutazioni).toLocaleString("it-IT")+" valutazioni":""}${sm.versione?" · v"+esc(sm.versione):""}</div></div>`;
+  });
+  const n=all.length, bad=all.filter(r=>r.voto<SOGLIA).length;
+  const avg=n?all.reduce((a,r)=>a+r.voto,0)/n:null;
+  h+=`<div class="card kpi"><div class="l">Recensioni nel periodo</div><div class="v">${n}</div><div class="s">media ${avg?avg.toFixed(2).replace(".",","):"–"} ★</div></div>`;
+  h+=`<div class="card kpi"><div class="l">Sotto ${SOGLIA} stelle</div><div class="v" style="color:${bad?"var(--critical)":"inherit"}">${bad}</div><div class="s">${n?Math.round(bad/n*100)+"% del periodo":""}</div></div>`;
+  el.innerHTML=h;
+}
+
+function weekKey(d){const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x.getTime();}
+
+function trend(all){
+  const box=document.getElementById("ch-trend"), W=box.clientWidth||700, H=240, m={l:34,r:12,t:10,b:26};
+  const stores=["iOS","Android"].filter(s=>st.store==="all"||st.store===s);
+  document.getElementById("leg-trend").innerHTML=stores.map(s=>`<span><span class="dot" style="background:${col(s)}"></span>${s}</span>`).join("");
+  const by={}; all.forEach(r=>{const k=weekKey(r.data);(by[r.store]??={});(by[r.store][k]??=[]).push(r.voto);});
+  const keys=[...new Set(all.map(r=>weekKey(r.data)))].sort((a,b)=>a-b);
+  if(keys.length<2){box.innerHTML=`<div class="empty">Servono almeno due settimane di dati nel periodo scelto</div>`;return;}
+  const x=k=>m.l+(k-keys[0])/(keys.at(-1)-keys[0])*(W-m.l-m.r), y=v=>m.t+(5-v)/4*(H-m.t-m.b);
+  let s=`<svg width="${W}" height="${H}">`;
+  [1,2,3,4,5].forEach(v=>s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}★</text>`);
+  s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(SOGLIA)}" y2="${y(SOGLIA)}" stroke="var(--critical)" stroke-dasharray="4 4" opacity=".6"/>`;
+  const step=Math.max(1,Math.ceil(keys.length/7));
+  keys.forEach((k,i)=>{if(i%step===0)s+=`<text x="${x(k)}" y="${H-6}" text-anchor="middle">${new Date(k).toLocaleDateString("it-IT",{day:"2-digit",month:"short"})}</text>`;});
+  stores.forEach(sn=>{
+    const pts=keys.filter(k=>by[sn]?.[k]).map(k=>[k,by[sn][k].reduce((a,b)=>a+b,0)/by[sn][k].length,by[sn][k].length]);
+    if(!pts.length) return;
+    s+=`<path d="${pts.map((p,i)=>(i?"L":"M")+x(p[0])+","+y(p[1])).join("")}" fill="none" stroke="${col(sn)}" stroke-width="2"/>`;
+    pts.forEach(p=>s+=`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="4" fill="${col(sn)}" stroke="var(--surface-1)" stroke-width="2"/>
+      <circle cx="${x(p[0])}" cy="${y(p[1])}" r="12" fill="transparent" data-t="<b>${sn}</b> · sett. del ${new Date(p[0]).toLocaleDateString("it-IT")}<br>media ${p[1].toFixed(2).replace(".",",")}★ su ${p[2]} recensioni"/>`);
+  });
+  box.innerHTML=s+"</svg>"; bindTips(box);
+}
+
+function hbars(boxId,items,{color="var(--bar)",colorFn=null,unit=""}={}){
+  const box=document.getElementById(boxId);
+  if(!items.length||!items.some(i=>i[1])){box.innerHTML=`<div class="empty">Nessun dato nel periodo</div>`;return;}
+  const W=box.clientWidth||400, lw=150, rh=26, H=items.length*rh+4, max=Math.max(...items.map(i=>i[1]));
+  let s=`<svg width="${W}" height="${H}">`;
+  items.forEach(([lab,v],i)=>{const y=i*rh+4, w=max?(v/max)*(W-lw-44):0;
+    s+=`<text x="${lw-8}" y="${y+14}" text-anchor="end" style="fill:var(--text-primary)">${esc(lab)}</text>
+      <rect x="${lw}" y="${y+3}" width="${Math.max(w,v?3:0)}" height="16" rx="4" fill="${colorFn?colorFn(lab):color}"/>
+      <text x="${lw+w+6}" y="${y+15}">${v}${unit}</text>
+      <rect x="0" y="${y}" width="${W}" height="${rh}" fill="transparent" data-t="${esc(lab)}: <b>${v}</b>"/>`;});
+  box.innerHTML=s+"</svg>"; bindTips(box);
+}
+function bindTips(box){box.querySelectorAll("[data-t]").forEach(n=>{n.addEventListener("mousemove",e=>showTip(e,n.dataset.t));n.addEventListener("mouseleave",hideTip);});}
+
+function table(rows){
+  document.getElementById("n-rows").textContent=`· ${rows.length}`;
+  document.getElementById("rows").innerHTML = rows.length ? rows.slice(0,500).map(r=>{
+    const bad=r.voto<SOGLIA, t=temiDi(r);
+    return `<tr class="${bad?"bad":""}"><td style="white-space:nowrap">${fmtD(r.data)}</td>
+      <td><span class="dot" style="background:${col(r.store)}"></span>${r.store}</td>
+      <td class="stars" style="color:${bad?"var(--critical)":"var(--text-primary)"}">${stelle(r.voto)}</td>
+      <td>${r.titolo?`<b>${esc(r.titolo)}</b><br>`:""}${esc(r.testo)}<div class="muted">${esc(r.autore)}</div></td>
+      <td>${t.map(x=>`<span class="badge ${bad?"crit":""}">${x}</span>`).join("")}</td>
+      <td class="muted">${esc(r.versione)}</td>
+      <td>${r.risposta?`<span title="${esc(r.risposta)}" style="color:var(--good)">✓ Sì</span>`:`<span class="muted">No</span>`}</td></tr>`;
+  }).join("") : `<tr><td colspan="7" class="empty">Nessuna recensione con questi filtri</td></tr>`;
+}
+
+function render(){
+  const all=filtered({ignoreVoto:true}), rows=filtered();
+  kpis(all); trend(all);
+  hbars("ch-dist",[5,4,3,2,1].map(v=>[v+" ★",all.filter(r=>r.voto===v).length]),
+        {colorFn:l=>parseInt(l)<SOGLIA?"var(--critical)":"var(--bar)"});
+  const bad=all.filter(r=>r.voto<SOGLIA), cnt={};
+  bad.forEach(r=>{const t=temiDi(r);(t.length?t:["Altro"]).forEach(x=>cnt[x]=(cnt[x]||0)+1);});
+  hbars("ch-temi",Object.entries(cnt).sort((a,b)=>b[1]-a[1]),{color:"var(--critical)"});
+  const ver={}; bad.forEach(r=>{const k=r.versione||"n.d.";ver[k]=(ver[k]||0)+1;});
+  hbars("ch-ver",Object.entries(ver).sort((a,b)=>b[0].localeCompare(a[0],undefined,{numeric:true})).slice(0,8),{color:"var(--critical)"});
+  table(rows);
+}
+document.getElementById("gen").textContent=D.generato;
+document.getElementById("totale").textContent=`${D.reviews.length} recensioni nello storico`;
+render(); addEventListener("resize",()=>render());
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "ios_app_id": "6466825865",
+  "android_package": "it.compass.pagolight",
+  "country": "it",
+  "lang": "it",
+  "soglia_stelle": 4,
+  "ios_pagine_rss": 10,
+  "android_max_recensioni": 300,
+  "notifica_desktop": true,
+  "teams_webhook_url": "",
+  "apri_dashboard_su_alert": false
+}
