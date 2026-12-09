@@ -8,7 +8,8 @@ on:
 permissions:
   contents: write
   issues: write
-
+env:
+  TZ: Europe/Rome
 concurrency:
   group: monitor-recensioni
   cancel-in-progress: false
