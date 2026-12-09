@@ -4439,12 +4439,24 @@
    "versione": "1.0.7",
    "risposta": "Ciao, ti invitiamo a riprovare l'aggiornamento dell'app poichè sono stati risolti i disguidi tecnici registrati per un breve lasso di tempo. Se vorrai darci un feedback sull'aggiornamento eseguito te ne saremmo grati. Scrivici a recensioni@heylight.com. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-09T10:56:27"
+  },
+  "and-20fc0ae3-88d2-461e-9973-3798e10492b1": {
+   "id": "and-20fc0ae3-88d2-461e-9973-3798e10492b1",
+   "store": "Android",
+   "autore": "Dyamon 87",
+   "data": "2026-12-08T13:36:58",
+   "voto": 1,
+   "titolo": "",
+   "testo": "ottimo pagatore senza nemmeno un giorno di ritardo, provo giusto per vedere i tassi una simulazione di prestito, esito negativo senza nessuna motivazione, che mi pregiudica in finanziarie serie e mi abbassa i punteggi solo perché questa app farlocca ha detto no, dopo che ovunque io in vita mia sia andato un altro po' mi stendevano il tappeto rosso. BUFFONI",
+   "versione": "",
+   "risposta": "",
+   "visto_il": "2026-12-09T17:40:17"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54145,
-   "n_valutazioni": 567,
+   "voto_medio": 4.54305,
+   "n_valutazioni": 569,
    "versione": "1.0.29"
   },
   "Android": {
@@ -4457,6 +4469,11 @@
   {
    "ts": "2026-12-09T10:56",
    "iOS": 4.541,
+   "Android": 3.099
+  },
+  {
+   "ts": "2026-12-09T17:40",
+   "iOS": 4.543,
    "Android": 3.099
   }
  ],
