@@ -917,9 +917,9 @@
    "store": "Android",
    "autore": "paolo castiglia",
    "data": "2026-12-06T19:23:28",
-   "voto": 1,
+   "voto": 5,
    "titolo": "",
-   "testo": "non riesco più ad entrare nell'applicazione... errore tecnico ...sicuramente e dovuto all'ultimo aggiornamento...il mio tel redmi note",
+   "testo": "non riesco più ad entrare nell'applicazione... errore tecnico ...sicuramente e dovuto all'ultimo aggiornamento...il mio tel redmi note...aggiornamento dopo circa un paio di giorni della mia recensione negativa ...il problema e stato risolto app funzionante ...grazie",
    "versione": "1.0.29",
    "risposta": "Ciao Paolo, siamo già a conoscenza dell'anomalia che stai riscontrando e i nostri tecnici sono al lavoro per ripristinare il corretto funzionamento dell'app nel più breve tempo possibile. Ti ringraziamo per la pazienza, ci scusiamo per l'inconveniente. Il Team di HeyLight",
    "visto_il": "2026-12-09T10:56:27"
@@ -4449,7 +4449,7 @@
    "titolo": "",
    "testo": "ottimo pagatore senza nemmeno un giorno di ritardo, provo giusto per vedere i tassi una simulazione di prestito, esito negativo senza nessuna motivazione, che mi pregiudica in finanziarie serie e mi abbassa i punteggi solo perché questa app farlocca ha detto no, dopo che ovunque io in vita mia sia andato un altro po' mi stendevano il tappeto rosso. BUFFONI",
    "versione": "",
-   "risposta": "",
+   "risposta": "Ciao, comprendiamo la tua delusione per l'esito della richiesta. Le valutazioni di finanziamento tengono conto di diversi elementi e non soltanto della puntualità nei pagamenti. Se desideri approfondire la tua situazione, scrivici a recensioni@heylight.com e ti ricontatteremo noi. Il Team di HeyLight",
    "visto_il": "2026-12-09T17:40:17"
   },
   "and-71b686e6-933e-4473-891f-fc7055b382db": {
@@ -4461,7 +4461,7 @@
    "titolo": "",
    "testo": "pure a me per un paio di giorni l'app non funzionava più sul mio cellulare. ora e tornato a funzionare perfettamente dopo una settimana circa.",
    "versione": "1.0.29",
-   "risposta": "",
+   "risposta": "Grazie per la tua testimonianza! Ci scusiamo per il disagio e siamo lieti che il problema si sia risolto. Continuiamo a lavorare per migliorare l'esperienza offerta ai nostri clienti. Il Team di HeyLight",
    "visto_il": "2026-12-09T22:56:53"
   },
   "and-7144bf34-b755-4ba1-be41-77909b86ba41": {
@@ -4496,8 +4496,8 @@
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.059406,
-   "n_valutazioni": 851,
+   "voto_medio": 3.08,
+   "n_valutazioni": 852,
    "versione": "1.0.29"
   }
  },
@@ -4526,6 +4526,11 @@
    "ts": "2026-12-10T12:17",
    "iOS": 4.544,
    "Android": 3.059
+  },
+  {
+   "ts": "2026-12-10T17:53",
+   "iOS": 4.544,
+   "Android": 3.08
   }
  ],
  "first_run_done": true
