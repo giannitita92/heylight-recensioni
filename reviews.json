@@ -4463,6 +4463,30 @@
    "versione": "1.0.29",
    "risposta": "",
    "visto_il": "2026-12-09T22:56:53"
+  },
+  "and-7144bf34-b755-4ba1-be41-77909b86ba41": {
+   "id": "and-7144bf34-b755-4ba1-be41-77909b86ba41",
+   "store": "Android",
+   "autore": "Michela Casagrande",
+   "data": "2026-12-09T11:06:49",
+   "voto": 1,
+   "titolo": "",
+   "testo": "è una settimana che l'app non funziona,non si apre. errore tecnico. ho chiamato e mi hanno detto che non hanno avuto altri riscontri negativi 🤷‍♀️. L'app è stata ripristinata grazie.",
+   "versione": "1.0.29",
+   "risposta": "Ciao Michela, siamo già a conoscenza dell'anomalia che stai riscontrando e i nostri tecnici sono al lavoro per ripristinare il corretto funzionamento dell'app nel più breve tempo possibile. Ti ringraziamo per la pazienza, ci scusiamo per l'inconveniente. Il Team di HeyLight",
+   "visto_il": "2026-12-10T12:17:52"
+  },
+  "and-319c6705-ccbc-4d30-89eb-d2dfbde45d1b": {
+   "id": "and-319c6705-ccbc-4d30-89eb-d2dfbde45d1b",
+   "store": "Android",
+   "autore": "Niko Man",
+   "data": "2026-12-09T08:54:26",
+   "voto": 5,
+   "titolo": "",
+   "testo": "Modifico la mia precedente recensione per esprimere la mia soddisfazione. Avevo riscontrato un problema di accesso all’app HeyLight, ma grazie all’intervento dell’assistenza ho ricevuto il supporto necessario e il problema è stato risolto con professionalità e disponibilità. Ho trovato un servizio clienti attento e tempestivo,che ha seguito con cura fino alla completa risoluzione del problema. Complimenti e grazie per il supporto ricevuto! Esperienza positiva, sperando che non succeda mai più..",
+   "versione": "1.0.29",
+   "risposta": "",
+   "visto_il": "2026-12-10T12:17:52"
   }
  },
  "summary": {
@@ -4472,8 +4496,8 @@
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.1176472,
-   "n_valutazioni": 847,
+   "voto_medio": 3.059406,
+   "n_valutazioni": 851,
    "versione": "1.0.29"
   }
  },
@@ -4497,6 +4521,11 @@
    "ts": "2026-12-10T02:32",
    "iOS": 4.544,
    "Android": 3.118
+  },
+  {
+   "ts": "2026-12-10T12:17",
+   "iOS": 4.544,
+   "Android": 3.059
   }
  ],
  "first_run_done": true
