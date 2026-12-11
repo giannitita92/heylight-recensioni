@@ -4485,19 +4485,31 @@
    "titolo": "",
    "testo": "Modifico la mia precedente recensione per esprimere la mia soddisfazione. Avevo riscontrato un problema di accesso all’app HeyLight, ma grazie all’intervento dell’assistenza ho ricevuto il supporto necessario e il problema è stato risolto con professionalità e disponibilità. Ho trovato un servizio clienti attento e tempestivo,che ha seguito con cura fino alla completa risoluzione del problema. Complimenti e grazie per il supporto ricevuto! Esperienza positiva, sperando che non succeda mai più..",
    "versione": "1.0.29",
-   "risposta": "",
+   "risposta": "Grazie per aver condiviso la tua esperienza positiva! Ci fa davvero piacere sapere che il nostro team ti abbia supportato fino alla risoluzione del problema. Continueremo a impegnarci per offrirti un servizio sempre migliore! Il Team di HeyLight",
    "visto_il": "2026-12-10T12:17:52"
+  },
+  "and-46c52c62-e68e-4737-b0e3-d332d837ac7f": {
+   "id": "and-46c52c62-e68e-4737-b0e3-d332d837ac7f",
+   "store": "Android",
+   "autore": "Gabriele Scarpitta",
+   "data": "2026-12-10T00:43:32",
+   "voto": 1,
+   "titolo": "",
+   "testo": "l'app non è per niente ottimizzata e il sistema di valutazione di Compass è pessimo, se vuole competere con altri che offrono il sistema \"paga in 3/4 rate\" sono fortemente indietro sia come partner sia nella loro selezione iniziale, la trattano come un piccolo finanziamento / carta di credito, strada completamente sbagliata.",
+   "versione": "",
+   "risposta": "",
+   "visto_il": "2026-12-11T09:33:06"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54385,
-   "n_valutazioni": 570,
+   "voto_medio": 4.54704,
+   "n_valutazioni": 574,
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.08,
-   "n_valutazioni": 852,
+   "voto_medio": 3.13,
+   "n_valutazioni": 856,
    "versione": "1.0.29"
   }
  },
@@ -4531,6 +4543,11 @@
    "ts": "2026-12-10T17:53",
    "iOS": 4.544,
    "Android": 3.08
+  },
+  {
+   "ts": "2026-12-11T09:33",
+   "iOS": 4.547,
+   "Android": 3.13
   }
  ],
  "first_run_done": true
