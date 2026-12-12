@@ -4497,19 +4497,19 @@
    "titolo": "",
    "testo": "l'app non è per niente ottimizzata e il sistema di valutazione di Compass è pessimo, se vuole competere con altri che offrono il sistema \"paga in 3/4 rate\" sono fortemente indietro sia come partner sia nella loro selezione iniziale, la trattano come un piccolo finanziamento / carta di credito, strada completamente sbagliata.",
    "versione": "",
-   "risposta": "",
+   "risposta": "Ciao Gabriele, ti ringraziamo per aver condiviso il tuo feedback, ci dispiace che la tua esperienza non abbia soddisfatto le tue aspettative. Prendiamo in considerazione i suggerimenti ricevuti dai clienti per migliorare costantemente sia i servizi digitali sia l'esperienza d'uso dei nostri prodotti. Ti ringraziamo il Team di HeyLight",
    "visto_il": "2026-12-11T09:33:06"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54704,
-   "n_valutazioni": 574,
+   "voto_medio": 4.54861,
+   "n_valutazioni": 576,
    "versione": "1.0.29"
   },
   "Android": {
    "voto_medio": 3.13,
-   "n_valutazioni": 856,
+   "n_valutazioni": 858,
    "versione": "1.0.29"
   }
  },
@@ -4547,6 +4547,11 @@
   {
    "ts": "2026-12-11T09:33",
    "iOS": 4.547,
+   "Android": 3.13
+  },
+  {
+   "ts": "2026-12-12T03:30",
+   "iOS": 4.549,
    "Android": 3.13
   }
  ],
