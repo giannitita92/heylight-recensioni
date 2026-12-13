@@ -4499,17 +4499,29 @@
    "versione": "",
    "risposta": "Ciao Gabriele, ti ringraziamo per aver condiviso il tuo feedback, ci dispiace che la tua esperienza non abbia soddisfatto le tue aspettative. Prendiamo in considerazione i suggerimenti ricevuti dai clienti per migliorare costantemente sia i servizi digitali sia l'esperienza d'uso dei nostri prodotti. Ti ringraziamo il Team di HeyLight",
    "visto_il": "2026-12-11T09:33:06"
+  },
+  "and-a7363c20-3cb2-495a-978b-1efef0043e20": {
+   "id": "and-a7363c20-3cb2-495a-978b-1efef0043e20",
+   "store": "Android",
+   "autore": "MIRKO Marangon",
+   "data": "2026-12-12T18:27:39",
+   "voto": 4,
+   "titolo": "",
+   "testo": "Non sempre si trova quello che si cerca però ok! L app va bene l assistenza un po' meno",
+   "versione": "",
+   "risposta": "",
+   "visto_il": "2026-12-14T00:49:41"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54939,
-   "n_valutazioni": 577,
+   "voto_medio": 4.54844,
+   "n_valutazioni": 578,
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.13,
-   "n_valutazioni": 858,
+   "voto_medio": 3.12,
+   "n_valutazioni": 859,
    "versione": "1.0.29"
   }
  },
@@ -4563,6 +4575,11 @@
    "ts": "2026-12-13T08:37",
    "iOS": 4.549,
    "Android": 3.13
+  },
+  {
+   "ts": "2026-12-14T00:49",
+   "iOS": 4.548,
+   "Android": 3.12
   }
  ],
  "first_run_done": true
