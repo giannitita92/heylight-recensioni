@@ -4509,19 +4509,31 @@
    "titolo": "",
    "testo": "Non sempre si trova quello che si cerca però ok! L app va bene l assistenza un po' meno",
    "versione": "",
-   "risposta": "",
+   "risposta": "Ciao Mirko, grazie per la tua valutazione. Siamo felici che tu abbia apprezzato l’app ma ci dispiace che l’assistenza non abbia soddisfatto pienamente le tue aspettative. Ci piacerebbe approfondire la tua esperienza, scrivi a recensioni@heylight.com indicando i tuoi dati. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-14T00:49:41"
+  },
+  "and-bb5a9170-55aa-406b-bca5-5a719f020863": {
+   "id": "and-bb5a9170-55aa-406b-bca5-5a719f020863",
+   "store": "Android",
+   "autore": "Sara Grilli",
+   "data": "2026-12-14T09:10:27",
+   "voto": 1,
+   "titolo": "",
+   "testo": "attenzione, vi saranno richiesti dati personali non necessari ai fini della registrazione. e comunque non si paga a rate",
+   "versione": "",
+   "risposta": "",
+   "visto_il": "2026-12-15T12:28:52"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54844,
-   "n_valutazioni": 578,
+   "voto_medio": 4.54922,
+   "n_valutazioni": 579,
    "versione": "1.0.29"
   },
   "Android": {
-   "voto_medio": 3.12,
-   "n_valutazioni": 859,
+   "voto_medio": 3.16,
+   "n_valutazioni": 861,
    "versione": "1.0.29"
   }
  },
@@ -4585,6 +4597,11 @@
    "ts": "2026-12-14T15:09",
    "iOS": 4.548,
    "Android": 3.12
+  },
+  {
+   "ts": "2026-12-15T12:28",
+   "iOS": 4.549,
+   "Android": 3.16
   }
  ],
  "first_run_done": true
