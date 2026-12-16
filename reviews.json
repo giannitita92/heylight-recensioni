@@ -4521,20 +4521,20 @@
    "titolo": "",
    "testo": "attenzione, vi saranno richiesti dati personali non necessari ai fini della registrazione. e comunque non si paga a rate",
    "versione": "",
-   "risposta": "",
+   "risposta": "Ciao Sara, ci dispiace per le difficoltà riscontrate. Ti invitiamo a scriverci a recensioni@heylight.com in modo da verificare la tua posizione e chiarire eventuali dubbi sui dati richiesti e sul servizio di pagamento rateale. Buona giornata! Il Team di Heylight",
    "visto_il": "2026-12-15T12:28:52"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54922,
-   "n_valutazioni": 579,
-   "versione": "1.0.29"
+   "voto_medio": 4.55,
+   "n_valutazioni": 580,
+   "versione": "1.0.30"
   },
   "Android": {
    "voto_medio": 3.16,
    "n_valutazioni": 861,
-   "versione": "1.0.29"
+   "versione": "1.0.30"
   }
  },
  "snapshots": [
@@ -4606,6 +4606,11 @@
   {
    "ts": "2026-12-16T06:57",
    "iOS": 4.549,
+   "Android": 3.16
+  },
+  {
+   "ts": "2026-12-16T18:15",
+   "iOS": 4.55,
    "Android": 3.16
   }
  ],
