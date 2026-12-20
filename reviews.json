@@ -4535,6 +4535,18 @@
    "versione": "1.0.30",
    "risposta": "",
    "visto_il": "2026-12-19T13:19:41"
+  },
+  "and-82da8699-4e92-4c64-bcaf-9e762f010559": {
+   "id": "and-82da8699-4e92-4c64-bcaf-9e762f010559",
+   "store": "Android",
+   "autore": "E. Q.",
+   "data": "2026-12-19T20:11:05",
+   "voto": 1,
+   "titolo": "",
+   "testo": "scaricato app. inserito il numero di cellulare poi mi ha dato il codice, che ho inserito.... mi ha chiesto la mail l'ho inserita e mi ha chiesto il codice mandato tramite mail, che però non è mai arrivato, quindi riprovo , numero di telefono codice, scrivo la mail e mi dice che è già registrata....?!?!?! e non mi fa entrare nell'app.... quindi?",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2026-12-20T23:25:12"
   }
  },
  "summary": {
@@ -4544,8 +4556,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.1960785,
-   "n_valutazioni": 862,
+   "voto_medio": 3.14,
+   "n_valutazioni": 863,
    "versione": "1.0.30"
   }
  },
@@ -4714,6 +4726,11 @@
    "ts": "2026-12-20T19:24",
    "iOS": 4.552,
    "Android": 3.196
+  },
+  {
+   "ts": "2026-12-20T23:25",
+   "iOS": 4.552,
+   "Android": 3.14
   }
  ],
  "first_run_done": true
