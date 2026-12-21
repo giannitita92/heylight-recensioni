@@ -4533,7 +4533,7 @@
    "titolo": "",
    "testo": "buongiorno mi sono trovato bene grazie",
    "versione": "1.0.30",
-   "risposta": "",
+   "risposta": "Ciao Rosario, grazie per la tua valutazione. Siamo felici che la tua esperienza con la nostra app sia stata positiva. Grazie per la fiducia! Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-19T13:19:41"
   },
   "and-82da8699-4e92-4c64-bcaf-9e762f010559": {
@@ -4545,7 +4545,7 @@
    "titolo": "",
    "testo": "scaricato app. inserito il numero di cellulare poi mi ha dato il codice, che ho inserito.... mi ha chiesto la mail l'ho inserita e mi ha chiesto il codice mandato tramite mail, che però non è mai arrivato, quindi riprovo , numero di telefono codice, scrivo la mail e mi dice che è già registrata....?!?!?! e non mi fa entrare nell'app.... quindi?",
    "versione": "1.0.30",
-   "risposta": "",
+   "risposta": "Ciao, ci dispiace che tu non riesca ad accedere alla nostra app. Vorremmo approfondire il problema riscontrato durante la registrazione e aiutarti a risolverlo. Scrivici a recensioni@heylight.com indicando i tuoi dati e le difficoltà incontrate, così da poter effettuare le necessarie verifiche. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-20T23:25:12"
   }
  },
@@ -4556,8 +4556,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.14,
-   "n_valutazioni": 863,
+   "voto_medio": 3.1584158,
+   "n_valutazioni": 864,
    "versione": "1.0.30"
   }
  },
@@ -4741,6 +4741,11 @@
    "ts": "2026-12-21T09:56",
    "iOS": 4.552,
    "Android": 3.14
+  },
+  {
+   "ts": "2026-12-21T19:58",
+   "iOS": 4.552,
+   "Android": 3.158
   }
  ],
  "first_run_done": true
