@@ -4547,12 +4547,24 @@
    "versione": "1.0.30",
    "risposta": "Ciao, ci dispiace che tu non riesca ad accedere alla nostra app. Vorremmo approfondire il problema riscontrato durante la registrazione e aiutarti a risolverlo. Scrivici a recensioni@heylight.com indicando i tuoi dati e le difficoltà incontrate, così da poter effettuare le necessarie verifiche. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-20T23:25:12"
+  },
+  "ios-14943621828": {
+   "id": "ios-14943621828",
+   "store": "iOS",
+   "autore": "Parthenope 1976",
+   "data": "2026-12-21T20:50:50",
+   "voto": 1,
+   "titolo": "Scarsa",
+   "testo": "Non riconosce i miei documenti dopo aver cambiato cellulare! Tante segnalazioni ma non ha risolto nulla! Bah",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2026-12-23T18:19:11"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.55385,
-   "n_valutazioni": 585,
+   "voto_medio": 4.54854,
+   "n_valutazioni": 587,
    "versione": "1.0.30"
   },
   "Android": {
@@ -4775,6 +4787,11 @@
   {
    "ts": "2026-12-23T11:02",
    "iOS": 4.554,
+   "Android": 3.129
+  },
+  {
+   "ts": "2026-12-23T18:19",
+   "iOS": 4.549,
    "Android": 3.129
   }
  ],
