@@ -4563,13 +4563,13 @@
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54854,
-   "n_valutazioni": 587,
+   "voto_medio": 4.54932,
+   "n_valutazioni": 588,
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.128713,
-   "n_valutazioni": 866,
+   "voto_medio": 3.1470587,
+   "n_valutazioni": 867,
    "versione": "1.0.30"
   }
  },
@@ -4808,6 +4808,11 @@
    "ts": "2026-12-24T11:39",
    "iOS": 4.549,
    "Android": 3.129
+  },
+  {
+   "ts": "2026-12-24T18:46",
+   "iOS": 4.549,
+   "Android": 3.147
   }
  ],
  "first_run_done": true
