@@ -4559,6 +4559,18 @@
    "versione": "1.0.30",
    "risposta": "",
    "visto_il": "2026-12-23T18:19:11"
+  },
+  "and-a3b4f135-07d6-4704-a65b-e76f53c3017b": {
+   "id": "and-a3b4f135-07d6-4704-a65b-e76f53c3017b",
+   "store": "Android",
+   "autore": "Andrea Sorrentino",
+   "data": "2026-12-26T13:43:21",
+   "voto": 1,
+   "titolo": "",
+   "testo": "ho provato ad acquistare più volte. aprendo siti dal app per pagamento. e mi dice sempre la stessa cosa. ops qualcosa è andato storto. ma secondo me l'unica cosa storta. è proprio questa app. messa in giro senza nemmeno attestare le proprie funzionalità",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2026-12-27T15:41:15"
   }
  },
  "summary": {
@@ -4568,8 +4580,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.1730769,
-   "n_valutazioni": 869,
+   "voto_medio": 3.152381,
+   "n_valutazioni": 870,
    "versione": "1.0.30"
   }
  },
@@ -4868,6 +4880,11 @@
    "ts": "2026-12-27T08:17",
    "iOS": 4.549,
    "Android": 3.173
+  },
+  {
+   "ts": "2026-12-27T15:41",
+   "iOS": 4.549,
+   "Android": 3.152
   }
  ],
  "first_run_done": true
