@@ -4569,7 +4569,7 @@
    "titolo": "",
    "testo": "ho provato ad acquistare più volte. aprendo siti dal app per pagamento. e mi dice sempre la stessa cosa. ops qualcosa è andato storto. ma secondo me l'unica cosa storta. è proprio questa app. messa in giro senza nemmeno attestare le proprie funzionalità",
    "versione": "1.0.30",
-   "risposta": "",
+   "risposta": "Ciao Andrea, vorremmo approfondire il problema riscontrato in fase di accesso ai servizio HeyLight. Scrivici a recensioni@heylight.com indicando i tuoi dati e le difficoltà incontrate, così da poter effettuare le necessarie verifiche. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-27T15:41:15"
   }
  },
@@ -4898,6 +4898,11 @@
   },
   {
    "ts": "2026-12-28T07:38",
+   "iOS": 4.549,
+   "Android": 3.152
+  },
+  {
+   "ts": "2026-12-28T18:51",
    "iOS": 4.549,
    "Android": 3.152
   }
