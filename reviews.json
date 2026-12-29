@@ -4583,12 +4583,24 @@
    "versione": "1.0.30",
    "risposta": "Ciao Sebastiano, grazie per la recensione positiva! Buona giornata , Il Team di Heylight",
    "visto_il": "2026-12-29T10:38:13"
+  },
+  "ios-14969088332": {
+   "id": "ios-14969088332",
+   "store": "iOS",
+   "autore": "DevisTheStig",
+   "data": "2026-12-28T05:24:14",
+   "voto": 2,
+   "titolo": "L’utilità è massima lo sviluppo app è pessimo",
+   "testo": "Un bug dietro l’altro, se desideri operare in autonomia alla fine si finisce sempre per contattare un operatore.",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2026-12-30T00:40:38"
   }
  },
  "summary": {
   "iOS": {
-   "voto_medio": 4.54932,
-   "n_valutazioni": 588,
+   "voto_medio": 4.54575,
+   "n_valutazioni": 590,
    "versione": "1.0.30"
   },
   "Android": {
@@ -4931,6 +4943,11 @@
   {
    "ts": "2026-12-29T19:03",
    "iOS": 4.549,
+   "Android": 3.13
+  },
+  {
+   "ts": "2026-12-30T00:40",
+   "iOS": 4.546,
    "Android": 3.13
   }
  ],
