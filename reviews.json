@@ -4571,6 +4571,18 @@
    "versione": "1.0.30",
    "risposta": "Ciao Andrea, vorremmo approfondire il problema riscontrato in fase di accesso ai servizio HeyLight. Scrivici a recensioni@heylight.com indicando i tuoi dati e le difficoltà incontrate, così da poter effettuare le necessarie verifiche. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-27T15:41:15"
+  },
+  "and-df2bc52e-e2b1-49ea-b6eb-0d786a7ba06d": {
+   "id": "and-df2bc52e-e2b1-49ea-b6eb-0d786a7ba06d",
+   "store": "Android",
+   "autore": "Sebastiano Mozzillo",
+   "data": "2026-12-28T08:45:00",
+   "voto": 5,
+   "titolo": "",
+   "testo": "ok",
+   "versione": "1.0.30",
+   "risposta": "Ciao Sebastiano, grazie per la recensione positiva! Buona giornata , Il Team di Heylight",
+   "visto_il": "2026-12-29T10:38:13"
   }
  },
  "summary": {
@@ -4580,8 +4592,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.152381,
-   "n_valutazioni": 870,
+   "voto_medio": 3.13,
+   "n_valutazioni": 871,
    "versione": "1.0.30"
   }
  },
@@ -4910,6 +4922,11 @@
    "ts": "2026-12-29T02:55",
    "iOS": 4.549,
    "Android": 3.152
+  },
+  {
+   "ts": "2026-12-29T10:38",
+   "iOS": 4.549,
+   "Android": 3.13
   }
  ],
  "first_run_done": true
