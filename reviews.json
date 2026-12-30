@@ -4595,6 +4595,18 @@
    "versione": "1.0.30",
    "risposta": "",
    "visto_il": "2026-12-30T00:40:38"
+  },
+  "and-a044cbe5-a8ea-4810-b716-68f33b22e5ba": {
+   "id": "and-a044cbe5-a8ea-4810-b716-68f33b22e5ba",
+   "store": "Android",
+   "autore": "Manuel Fabbri",
+   "data": "2026-12-29T12:33:54",
+   "voto": 1,
+   "titolo": "",
+   "testo": "Volevo fare l'estinzione e mi dà vpos_not_init poi si freezza tutta l'app.",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2026-12-30T16:12:57"
   }
  },
  "summary": {
@@ -4604,8 +4616,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.13,
-   "n_valutazioni": 871,
+   "voto_medio": 3.09,
+   "n_valutazioni": 872,
    "versione": "1.0.30"
   }
  },
@@ -4954,6 +4966,11 @@
    "ts": "2026-12-30T07:31",
    "iOS": 4.547,
    "Android": 3.13
+  },
+  {
+   "ts": "2026-12-30T16:12",
+   "iOS": 4.547,
+   "Android": 3.09
   }
  ],
  "first_run_done": true
