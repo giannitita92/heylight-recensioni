@@ -4605,7 +4605,7 @@
    "titolo": "",
    "testo": "Volevo fare l'estinzione e mi dà vpos_not_init poi si freezza tutta l'app.",
    "versione": "1.0.30",
-   "risposta": "",
+   "risposta": "Ciao, se desideri estinguere devi contattare il servizio clienti al numero 0248244307 o scrivere a help@heylight.com. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-30T16:12:57"
   }
  },
@@ -4979,6 +4979,11 @@
   },
   {
    "ts": "2026-12-31T03:43",
+   "iOS": 4.547,
+   "Android": 3.09
+  },
+  {
+   "ts": "2026-12-31T11:57",
    "iOS": 4.547,
    "Android": 3.09
   }
