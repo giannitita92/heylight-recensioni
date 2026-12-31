@@ -4616,8 +4616,8 @@
    "versione": "1.0.30"
   },
   "Android": {
-   "voto_medio": 3.09,
-   "n_valutazioni": 872,
+   "voto_medio": 3.09901,
+   "n_valutazioni": 873,
    "versione": "1.0.30"
   }
  },
@@ -4986,6 +4986,11 @@
    "ts": "2026-12-31T11:57",
    "iOS": 4.547,
    "Android": 3.09
+  },
+  {
+   "ts": "2026-12-31T19:47",
+   "iOS": 4.547,
+   "Android": 3.099
   }
  ],
  "first_run_done": true
