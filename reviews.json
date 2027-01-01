@@ -4607,6 +4607,18 @@
    "versione": "1.0.30",
    "risposta": "Ciao, se desideri estinguere devi contattare il servizio clienti al numero 0248244307 o scrivere a help@heylight.com. Buona giornata! Il Team di HeyLight",
    "visto_il": "2026-12-30T16:12:57"
+  },
+  "and-fd3aa60b-c5b1-463f-aa92-86263210d1d7": {
+   "id": "and-fd3aa60b-c5b1-463f-aa92-86263210d1d7",
+   "store": "Android",
+   "autore": "Wazir Munassar",
+   "data": "2026-12-31T09:18:58",
+   "voto": 1,
+   "titolo": "",
+   "testo": "fa schifo sto app e l'azienda ,uso vari app di finanziamento,cambio il metedo di pagamento ogni volta tranne questo app mando una mail all'assistenza ti dice mandami la carta d'identità e la carta di credito oppure chiami a sto numero chiamo il numero dice richiami dopo il 15 ,altri app chiamo normale senza dover chiamare nessuno",
+   "versione": "1.0.30",
+   "risposta": "",
+   "visto_il": "2027-01-01T09:22:21"
   }
  },
  "summary": {
@@ -4617,7 +4629,7 @@
   },
   "Android": {
    "voto_medio": 3.09901,
-   "n_valutazioni": 873,
+   "n_valutazioni": 874,
    "versione": "1.0.30"
   }
  },
@@ -4994,6 +5006,11 @@
   },
   {
    "ts": "2027-01-01T01:37",
+   "iOS": 4.547,
+   "Android": 3.099
+  },
+  {
+   "ts": "2027-01-01T09:22",
    "iOS": 4.547,
    "Android": 3.099
   }
